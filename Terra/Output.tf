@@ -48,3 +48,8 @@ output "instance_states" {
     name => instance.instance_state
   }
 }
+
+output "control_node_public_ip" {
+  description = "Public IP of Ansible controller"
+  value       = aws_instance.example["control-node-ubuntu"].public_ip
+}

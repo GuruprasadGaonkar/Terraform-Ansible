@@ -48,7 +48,7 @@ variable "instances" {
 variable "instance_state" {
   description = "Desired EC2 instance state"
   type        = string
-  default     = "stopped"
+  default     = "running"
 
   validation {
     condition     = contains(["running", "stopped"], var.instance_state)
