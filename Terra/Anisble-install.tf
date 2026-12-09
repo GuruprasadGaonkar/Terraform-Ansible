@@ -17,6 +17,8 @@ resource "null_resource" "install_ansible" {
   provisioner "remote-exec" {
     inline = [
       "sudo apt-get update -y",
+      "sudo apt install software-properties-common -y",
+      "sudo add-apt-repository --yes --update ppa:ansible/ansible -y",
       "sudo apt-get install -y ansible -y",
       "ansible --version"
     ]
