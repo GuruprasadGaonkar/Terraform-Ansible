@@ -1,0 +1,10 @@
+
+[servers]
+worker-amazon ansible_host=50.17.61.20 ansible_user=ec2-user
+worker-ubuntu ansible_host=32.203.0.222 ansible_user=ubuntu
+worker-redhat ansible_host=3.88.185.7 ansible_user=ec2-user
+
+[all:vars]
+ansible_python_interpreter=/usr/bin/python3
+ansible_ssh_private_key_file=/home/ubuntu/.ssh/terraformkey
+ansible_host_key_checking=false
